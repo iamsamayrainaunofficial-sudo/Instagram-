@@ -1,0 +1,11 @@
+{
+  "trollheim-gnomes": {"platform": "instagram", "clip_seconds": [8, 60], "hashtags": "#indiegames #fantasygame #trolls #gnomes #game", "font": "TikTok Classic 2 (pending render support)", "footage_drive": "1c9rjo_jSuatmcc5KdCxdDL0j2OiBSCz3"},
+  "emiru-fortnite-creative": {"platform": "instagram", "required_tags": "#fortnitecreative #uefn", "mention": "Emiru + ExtraEmily", "min_reward_views": 10000, "vods": [{"id": 2944650569, "range": "5:34-7:39"}, {"id": 2944718982, "range": "4:11-6:18"}]},
+  "carvana-radiovana": {"platform": "instagram", "required": "@gocarvana #carvanapartner #paidad", "source_drive": "1HvPir_L5qe4YcGHzIJluo_rKdFtnilsL"},
+  "samsung-foldable": {"platform": "instagram", "required": "#Ad #ExploreGalaxy", "rule": "text hook first 2s", "source_drive": "1CJ5pFhHdClnzAQHN6fZ8se4Cse7Bss_0"},
+  "elf-up": {"platform": "instagram", "blocked": "girl-branded account required", "required": "#ad (last hashtag)"},
+  "mumford-sons": {"platform": "instagram", "rules": ["live audio KEEP", "no added music", "4 hashtags max"], "footage_folder": "1tNb55mmteEYkZIs2GRyl-yI3pqQBEvYP", "approval": "1500 views analytics"},
+  "sega-sth": {"platform": "instagram", "rules": ["EXACT caption copy", "@sth_game @SEGA_West", "logo watermark", "US/CA views paid only"], "logo": "f.io/Z5bPWh4z", "content": "f.io/oKgFG8LN"},
+  "first-press-podcast": {"platform": "instagram", "rules": ["NO COMMENTING (removal rule)", "$1.50/1k max $350"], "episodes": "4 Dropbox (Ethan/Jake/Lauren/Willie) dl=1"},
+  "its-personal-podcast": {"platform": "instagram", "blocked": "3k followers + 60-day account required", "timestamps": "in brief"}
+}
