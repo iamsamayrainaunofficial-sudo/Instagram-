@@ -2,7 +2,7 @@
   "project": "Instagram clipping agent (hands-free)",
   "created": "2026-12-13",
   "last_exp": "EXP-001",
-  "last_commit": "cd5fa84",
+  "last_commit": "0c9a7d6",
   "last_commit_msg": "initial rebuild",
   "next_action": "USER: 5 secrets dalo (IG_ACCESS_TOKEN, IG_USER_ID, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional GROQ_API_KEY/GEMINI_API_KEY/NVIDIA_API_KEY) -> phir Actions tab se 'Run workflow' ek baar test karo. AGENT: pehla run monitor karo, TROLLHEIM clip (queue/trollheim-gnomes.txt) 7-10 PM IST window me post hogi.",
   "campaigns": {
